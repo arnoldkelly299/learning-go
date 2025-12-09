@@ -3,7 +3,8 @@ package main
 import "fmt"
 
 func main() {
-	run()
+	act()
+	// run()
 	// geo()
 	// candb()
 	// loops()
